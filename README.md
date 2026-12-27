@@ -22,6 +22,8 @@
   <a href="https://charliehills.substack.com"><img src="https://img.shields.io/badge/newsletter-71k_readers-FFD11A?style=flat-square&labelColor=00132F" alt="MarTech AI newsletter"></a>
 </p>
 
+Find more free Claude skills in my [Claude skills library](https://charliehills.ai/skills), sorted by job.
+
 <p align="center">
   <a href="#install">Install</a> &nbsp;·&nbsp;
   <a href="#see-it-work">See it work</a> &nbsp;·&nbsp;
