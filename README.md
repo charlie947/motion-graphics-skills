@@ -19,7 +19,7 @@
   <img src="https://img.shields.io/badge/skills-15-D97557?style=flat-square&labelColor=00132F" alt="15 skills">
   <img src="https://img.shields.io/badge/runs_in-Claude_Code_%C2%B7_Codex-58B6FF?style=flat-square&labelColor=00132F" alt="Runs in Claude Code and Codex">
   <a href="LICENSE"><img src="https://img.shields.io/github/license/charlie947/motion-graphics-skills?style=flat-square&color=FFFFFF&labelColor=00132F" alt="Licence"></a>
-  <a href="https://charliehills.substack.com"><img src="https://img.shields.io/badge/newsletter-71k_readers-FFD11A?style=flat-square&labelColor=00132F" alt="MarTech AI newsletter"></a>
+  <a href="https://charliehills.substack.com"><img src="https://img.shields.io/badge/newsletter-90k_readers-FFD11A?style=flat-square&labelColor=00132F" alt="MarTech AI newsletter"></a>
 </p>
 
 Find more free Claude skills in my [Claude skills library](https://charliehills.ai/skills), sorted by job.
@@ -149,7 +149,7 @@ When you want a specific job done properly, pick a skill below.
 
 ## The skills
 
-Fourteen skills, in the order you use them. Type the line on the right into Claude Code and the right skill picks it up.
+Fifteen skills, in the order you use them. Type the line on the right into Claude Code and the right skill picks it up.
 
 | Stage | Skill | What you get | Say this |
 |---|---|---|---|
